@@ -8,7 +8,8 @@ layout, runs trains over it, and proves its safety rules hold in every state it 
 
 > **Status: foundation only.** The project layout, tooling, the track layout model with its
 > validation, and route finding with route conflicts exist and are tested. Route setting and
-> locking, train movement, exhaustive exploration, faults and timetables are not built yet.
+> locking, train movement, exhaustive exploration, faults, timetables and the
+> signaller's panel are not built yet.
 > See [the plan](docs/PLAN.md).
 
 ## What it will do
@@ -23,6 +24,9 @@ layout, runs trains over it, and proves its safety rules hold in every state it 
   trace to any state that breaks one.
 - **Fail safe** when track circuits, points or signals fail.
 - **Timetable:** run a day's timetable on a large layout, conflict-free, and measure it.
+- **Show it:** a signaller's panel in the browser, served locally: the layout as a schematic
+  with live aspects, routes and trains, routes set by clicking signals, and counterexample
+  traces replayed step by step. The panel only shows and requests; the interlocking decides.
 
 ## How it is proven
 
